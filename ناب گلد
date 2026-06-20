@@ -1,0 +1,14 @@
+gold-store/
+│
+├── index.html          // صفحه اصلی
+├── products.html       // خرید و فروش طلا
+├── login.html          // ورود و ثبت‌نام
+├── dashboard.html      // پنل کاربر
+├── css/
+│   └── style.css
+├── js/
+│   ├── app.js
+│   ├── auth.js
+│   └── price.js
+├── images/
+└── README.md
